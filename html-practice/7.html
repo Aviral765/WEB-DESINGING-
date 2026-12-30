@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Website Navigation</title>
+    <style>
+        body {
+            margin: 20px 30px;
+            font-family: "Times New Roman", serif;
+        }
+
+        .heading {
+            display: block;
+            background: lightgray;
+            padding: 12px;
+            text-align: center;
+            margin-bottom: 12px;
+        }
+
+        .heading span {
+            display: inline;
+            color: darkred;
+        }
+
+        .float-menu a {
+            float: left;
+            margin-right: 10px;
+            padding: 7px 5px;
+            background: lightblue;
+            color: darkblue;
+            text-decoration: none;
+        }
+
+        .inline-menu {
+            clear: both;
+            padding-top: 8px;
+        }
+
+        .inline-menu a {
+            display: inline-block;
+            width: 90px;
+            padding: 7px 0;
+            text-align: center;
+            background: lightgreen;
+            color: darkgreen;
+            text-decoration: none;
+        }
+
+        a:hover {
+            opacity: 0.8;
+        }
+    </style>
+</head>
+
+<body>
+    <header class="heading">My <span>Website</span> Navigation</header>
+    <nav class="float-menu">
+        <a href="#">Home</a><a href="#">About</a><a href="#">Services</a><a href="#">Contact</a>
+    </nav>
+    <nav class="inline-menu">
+        <a href="#">Dashboard</a><a href="#">Profile</a><a href="#">Messages</a><a href="#">Logout</a>
+    </nav>
+    <br>
+    <footer style="text-align:center">
+        Name :- Aviral Shukla <br>
+        Class :- CSE-5 <br>
+        Admission No. :- 2026B01010585
+    </footer>
+</body>
+
+</html>
