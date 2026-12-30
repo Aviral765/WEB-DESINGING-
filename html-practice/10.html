@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopEase Navbar</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        /* Mobile first */
+        .navbar {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            background: #222;
+            color: white;
+            padding: 1rem;
+        }
+
+        .logo {
+            font-size: 1.4rem;
+            font-weight: bold;
+        }
+
+        #menu-toggle {
+            display: none;
+        }
+
+        .hamburger {
+            font-size: 1.75rem;
+            cursor: pointer;
+            order: 2;
+        }
+
+        .links {
+            display: none;
+            flex-direction: column;
+            width: 100%;
+            text-align: center;
+            gap: 1rem;
+            padding: 1rem 0;
+            order: 3;
+        }
+
+        .actions {
+            display: flex;
+            gap: 1rem;
+            margin-left: auto;
+            margin-right: 1rem;
+        }
+
+        .navbar a {
+            color: white;
+            text-decoration: none;
+        }
+
+        #menu-toggle:checked~.links {
+            display: flex;
+        }
+
+        .welcome {
+            text-align: center;
+            padding: 5px;
+        }
+
+        /* Tablet and desktop */
+        @media (min-width: 769px) {
+            .hamburger {
+                display: none;
+            }
+
+            .links {
+                display: flex;
+                flex-direction: row;
+                width: auto;
+                order: 0;
+                padding: 0;
+                gap: 1.5rem;
+            }
+
+            .actions {
+                margin: 0;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="logo">ShopEase</div>
+        <input type="checkbox" id="menu-toggle">
+        <label for="menu-toggle" class="hamburger">&#9776;</label>
+        <div class="links">
+            <a href="#">Home</a><a href="#">Products</a><a href="#">Categories</a><a href="#">Deals</a><a href="#">Contact</a>
+        </div>
+        <div class="actions"><a href="#">Cart &#128722;</a><a href="#">Login</a></div>
+    </nav>
+    <div class="welcome">
+        <h3>Welcome to ShopEase!</h3>
+        <p>Your one-stop destination for all shopping needs.</p>
+    </div>
+    <br>
+    <footer style="text-align:center">
+        Name :- Aviral Shukla <br>
+        Class :- CSE-5 <br>
+        Admission No. :- 2026B01010585
+    </footer>
+</body>
+
+</html>
