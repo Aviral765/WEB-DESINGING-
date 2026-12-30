@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Form</title>
+</head>
+
+<body>
+    <h3 align="center">Student Registration Form</h3>
+    <hr>
+    <form action="submit.html" method="post">
+        <label for="firstname">Full Name:</label>
+        <input type="text" id="firstname" name="firstname" placeholder="Enter full name" required><br><br>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" placeholder="Email" required><br><br>
+
+        <label for="password">Password:</label>
+        <input type="password" id="password" name="password" placeholder="Password" required><br><br>
+
+        <label for="phone">Contact Number:</label>
+        <input type="tel" id="phone" name="phone" placeholder="Enter your phone number" required><br><br>
+
+        <label for="stream">Course:</label>
+        <select id="stream" name="stream" required>
+            <option value="" disabled selected>--Select Course--</option>
+            <option value="Arts">Arts</option>
+            <option value="Commerce">Commerce</option>
+            <option value="Science">Science</option>
+        </select><br><br>
+
+        <span>Gender:</span>
+        <input type="radio" id="male" name="gender" value="male" required>
+        <label for="male">Male</label>
+        <input type="radio" id="female" name="gender" value="female" required>
+        <label for="female">Female</label>
+        <input type="radio" id="other" name="gender" value="other" required>
+        <label for="other">Other</label><br><br>
+
+        <label for="message">Address:</label><br>
+        <textarea id="message" name="message" rows="4" cols="50" placeholder="Enter your address here..." required></textarea><br><br>
+
+        <input type="submit" value="Register">
+        <input type="reset" value="Clear">
+    </form>
+    <hr>
+    <p align="center">© 2026 Student Registration Portal.</p>
+    <footer>
+        Name :- Aviral Shukla <br>
+        CLASS :- CSE-5 <br>
+        Admission No. :- 2026B01010585
+    </footer>
+</body>
+
+</html>
