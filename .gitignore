@@ -1,0 +1,4 @@
+# Windows metadata files that should not be committed
+*.Zone.Identifier
+Thumbs.db
+desktop.ini
